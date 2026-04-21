@@ -1,0 +1,6 @@
+@APBD_TASK5_HostAddress = http://localhost:5210
+
+GET {{APBD_TASK5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
